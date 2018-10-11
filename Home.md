@@ -33,3 +33,7 @@ Está guía te ayudará a ensamblar y usar por primera vez la tarjeta **EL LAB: 
     * Sensor de sonido
     * Sensor de luz
     * Sensor de temperatura
+
+# Información adicional
+### [Notas Importantes](https://github.com/EL-LAB/EL-LAB_SLT_Board/wiki/05.-Notas-Importantes)
+* Entradas analógicas
